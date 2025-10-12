@@ -1,0 +1,39 @@
+:root {
+  --primary: #0d6efd;
+  --secondary: #6c757d;
+  --success: #198754;
+  --warning: #ffc107;
+  --danger: #dc3545;
+  --light: #f8f9fa;
+  --dark: #212529;
+  --border-radius: 0.5rem;
+  --transition-speed: 0.3s;
+  --font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: 16px;
+  background-color: var(--light);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: var(--heading-weight);
+  margin-bottom: 0.75rem;
+}
+
+
+.sidebar .nav-link {
+  transition: all 0.2s ease-in-out;
+}
+
+.sidebar .nav-link:hover {
+  background-color: #f1f3f5;
+}
+
+.sidebar .nav-link.active {
+  background-color: #e9f2ff;
+  border-left: 4px solid #0d6efd;
+}

@@ -1,0 +1,45 @@
+/* Summary Cards */
+.summary-card-mini {
+  min-width: 120px;
+  max-width: 140px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ffffff, #f8f9fa);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.summary-card-mini:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(13, 110, 253, 0.2);
+}
+
+/* Chart Canvas */
+canvas {
+  transition: transform 0.3s ease;
+}
+canvas:hover {
+  transform: scale(1.02);
+}
+
+/* Badges */
+.badge {
+  font-size: 0.85rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 50rem;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
+}
+
+.badge.bg-success,
+.badge.bg-warning,
+.badge.bg-danger {
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Buttons */
+.btn {
+  border-radius: var(--border-radius);
+  transition: all var(--transition-speed);
+}
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
